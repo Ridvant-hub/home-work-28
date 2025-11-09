@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carousel Slider</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="carousel">
+        <div id="slides-container">
+            <div class="slide active" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                <div class="slide-content">
+                    <h2>🚀 Інновації майбутнього</h2>
+                    <p class="subtitle">Технології, що змінюють світ</p>
+                    <p class="description">Відкрийте для себе нові можливості сучасних технологій та штучного інтелекту</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                <div class="slide-content">
+                    <h2>🎨 Творчість без меж</h2>
+                    <p class="subtitle">Ваша уява - наша реальність</p>
+                    <p class="description">Створюйте неймовірні проєкти з найкращими інструментами для дизайну</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                <div class="slide-content">
+                    <h2>🌊 Океан можливостей</h2>
+                    <p class="subtitle">Пориньте у світ розробки</p>
+                    <p class="description">Вивчайте сучасні фреймворки та створюйте дивовижні веб-додатки</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);">
+                <div class="slide-content">
+                    <h2>🎯 Досягайте цілей</h2>
+                    <p class="subtitle">Крок за кроком до успіху</p>
+                    <p class="description">Плануйте, організовуйте та реалізовуйте свої найсміливіші мрії</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);">
+                <div class="slide-content">
+                    <h2>🌟 Сяйте яскраво</h2>
+                    <p class="subtitle">Ваш шлях до вершини</p>
+                    <p class="description">Розвивайте свої навички та станьте професіоналом своєї справи</p>
+                </div>
+            </div>
+            <div class="slide" style="background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);">
+                <div class="slide-content">
+                    <h2>💡 Ідеї, що надихають</h2>
+                    <p class="subtitle">Креативність у кожній деталі</p>
+                    <p class="description">Знаходьте натхнення у простих речах та створюйте шедеври</p>
+                </div>
+            </div>
+        </div>
+        <div id="indicators-container">
+            <div class="indicator active" data-slide-to="0"></div>
+            <div class="indicator" data-slide-to="1"></div>
+            <div class="indicator" data-slide-to="2"></div>
+            <div class="indicator" data-slide-to="3"></div>
+            <div class="indicator" data-slide-to="4"></div>
+            <div class="indicator" data-slide-to="5"></div>
+        </div>
+        <div id="controls-container">
+            <button id="pause-btn"><i class="fas fa-pause"></i></button>
+            <button id="prev-btn"><i class="fas fa-chevron-left"></i></button>
+            <button id="next-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+    </div>
+
+    <script src="carousel.js"></script>
+</body>
+</html>
+
